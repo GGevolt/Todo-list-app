@@ -1,0 +1,19 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.TodoList" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+        <item name="android:datePickerDialogTheme">@style/dateDialogTheme</item>
+    </style>
+
+    <style name="dateDialogTheme" parent="Theme.MaterialComponents.Light.Dialog">
+        <item name="colorAccent">@color/blue</item>
+        <item name="android:buttonBarPositiveButtonStyle">@style/MyDatePickerDialogButtonTheme</item>
+        <item name="android:buttonBarNegativeButtonStyle">@style/MyDatePickerDialogButtonTheme</item>
+    </style>
+    <style name="MyDatePickerDialogButtonTheme" parent="Widget.MaterialComponents.Button.TextButton.Dialog">
+        <item name="android:textColor">@color/blue</item>
+    </style>
+
+    <style name="Theme.TodoList" parent="Base.Theme.TodoList" />
+</resources>

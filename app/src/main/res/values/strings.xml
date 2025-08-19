@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Todolist</string>
+    <string name="add_task">Add task</string>
+    <string name="add_new_todo">Add New Todo</string>
+    <string name="title">Title</string>
+    <string name="description">Todo description</string>
+    <string name="task_to_do">Task to do</string>
+    <string name="date_hint">YYYY/MM/DD</string>
+    <string name="time_hint">00 : 00</string>
+    <string name="pick_date">pick_date</string>
+    <string name="add">Add</string>
+    <string name="today">Today</string>
+    <string name="tomorrow">Tomorrow</string>
+    <string name="addtodo">AddToDo</string>
+    <string name="future_todos">Future Tasks</string>
+    <string name="todo_lists">Todo Lists</string>
+    <string name="past_todos">Past Tasks</string>
+    <string name="delete_todo">Delete todo</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="todo_detail">Todo detail</string>
+    <string name="todo_completed">Todo Completed</string>
+    <string name="edit_todo">Edit Todo</string>
+</resources>
